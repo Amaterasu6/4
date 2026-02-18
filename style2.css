@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+}
+
+body{
+    display: flex;
+}
+
+
+.right , .left {
+width: 50%;
+height: 100vh;
+}
+
+.right{
+    background-image: url(img/chris-lee-70l1tDAI6rM-unsplash\ 1\ \(1\).png);
+    background-position: center;
+    border-radius:40px;
+    background-size:100%;
+    background-repeat: no-repeat;
+}
+
+label {
+  display: block;
+}
+
+input{
+    margin-bottom: 20px;
+}
+
+.popa1{
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.popa2{
+margin-bottom: 32px;
+}
+
+.box{
+    
+    margin: 100px 175px;
+}
+
+.labelgag{
+    margin-bottom: 15px;
+}
+
+.vvod input{
+    width: 100%;
+    border: 1px solid;
+    padding: 5px;
+    border-color: #ddd;
+    border-radius: 10px;
+}
+
+.fgpass{
+    display: flex;
+    justify-content: space-between;
+}
+
+.fgpass a{
+color: blue;
+}
+
+.login .kuku{
+    display: flex;
+    justify-content: center;
+    color: white;
+    background-color:#3A5B22;
+    border-radius: 50px;
+    padding: 6px 0px;
+}
+
+.fofo a{
+    color: blue;
+}
+
+
+.or{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 30px 0px;
+}
+
+.or hr {
+  flex: 1;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+.signin{
+    display: flex;
+    gap: 15px;  
+    margin-bottom: 20px;
+}
+
+.btn-auth {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  background-color: white;
+  border: 1px solid #d1d1d1;
+  border-radius: 10px;
+  cursor: pointer;
+  min-width: 200px;
+}
+
+.reg p{ 
+ text-align: center; 
+}
+
+.reg a{
+    color:blue
+}
